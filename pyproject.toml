@@ -3,7 +3,7 @@ name = "soccerwise"
 description = "Tracking the annual Soccerwise Golden Boot competition and Over/Under predictions"
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
   { name = "Brian Greenwood" },
 ]
@@ -22,7 +22,8 @@ dependencies = [
   "streamlit>=1.65.0",
   "itscalledsoccer==2.4.1",
   "polars",
-  "great_tables"
+  "great_tables",
+  "pillow>=13.0.0"
 ]
 version = "0.1.1"
 
